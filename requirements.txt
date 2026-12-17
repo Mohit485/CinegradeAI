@@ -1,0 +1,9 @@
+google-generativeai
+opencv-python
+scenedetect[opencv]
+gradio
+fpdf2
+numpy
+Pillow
+ffmpeg-python
+pydantic
